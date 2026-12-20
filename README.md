@@ -97,7 +97,6 @@ Run Docker Compose to build the images and start all 5 services:
 ```powershell and VS code 
 docker compose up --build
 ```
-*(Or run in detached/background mode with `docker compose up -d --build`.)*
 
 ### Step 4: Verify Running Containers
 Check that all 5 containers (`multienv-frontend`, `multienv-backend-dev`, `multienv-backend-prod`, `multienv-mongo-dev`, `multienv-mongo-prod`) are `Up`:
@@ -158,8 +157,3 @@ docker compose ps
 
 ---
 
-## Troubleshooting
-
-
-- **`Bind for 0.0.0.0:3001 failed: port is already allocated`**:
-  Run `docker compose down` to clean up stale containers/networks, then run `docker compose up -d`.
